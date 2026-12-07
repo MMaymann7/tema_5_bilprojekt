@@ -1,0 +1,16 @@
+body {
+  background-color: darkgray;
+}
+
+h1 {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  color: orange;
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+p {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  color: white;
+  font-size: 1rem;
+}
